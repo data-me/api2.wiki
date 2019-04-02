@@ -12,6 +12,7 @@ Se coloca fuera de los def, es decir, de esta forma:
 
         `try:`
 
+Nota: Soporta & (and), | (or) and ~ (not).
 
 
 
